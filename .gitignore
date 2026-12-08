@@ -1,0 +1,13 @@
+.deps/
+__pycache__/
+*.py[cod]
+*.log
+.openai/
+qa/
+test-export.*
+test-page-*.png
+flatten-test.jpg
+flatten-preview.jpg
+.venv/
+.env
+.env.*
